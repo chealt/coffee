@@ -3,8 +3,8 @@
     "webshopItemProcessorErrors-221107a3": {
       "status": "pr-open",
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-07",
-      "occurrences": 88,
+      "lastSeen": "2026-12-14",
+      "occurrences": 97,
       "prNumber": 113
     },
     "webshopItemProcessorErrors-3a559474": {
@@ -64,24 +64,30 @@
     "webshopItemProcessorErrors-c03feb9c": {
       "status": "pr-open",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-07",
-      "occurrences": 8,
+      "lastSeen": "2026-12-14",
+      "occurrences": 10,
       "prNumber": 114
     },
     "webshopItemProcessorErrors-7af17a18": {
       "status": "pr-open",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-07",
-      "occurrences": 5,
+      "lastSeen": "2026-12-14",
+      "occurrences": 6,
       "prNumber": 115
     },
     "webshopItemProcessorErrors-59182de9": {
       "status": "pr-open",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-07",
-      "occurrences": 166,
+      "lastSeen": "2026-12-14",
+      "occurrences": 214,
       "prNumber": 112
+    },
+    "webshopItemProcessorErrors-627903e8": {
+      "status": "open",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "occurrences": 1
     }
   },
-  "lastScanAt": "2026-12-07T17:41:04.697Z"
+  "lastScanAt": "2026-12-14T23:40:22.008Z"
 }
