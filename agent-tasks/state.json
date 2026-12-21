@@ -3,8 +3,8 @@
     "webshopItemProcessorErrors-221107a3": {
       "status": "pr-open",
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-14",
-      "occurrences": 97,
+      "lastSeen": "2026-12-21",
+      "occurrences": 107,
       "prNumber": 113
     },
     "webshopItemProcessorErrors-3a559474": {
@@ -64,8 +64,8 @@
     "webshopItemProcessorErrors-c03feb9c": {
       "status": "pr-open",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-14",
-      "occurrences": 10,
+      "lastSeen": "2026-12-21",
+      "occurrences": 11,
       "prNumber": 114
     },
     "webshopItemProcessorErrors-7af17a18": {
@@ -89,5 +89,5 @@
       "occurrences": 1
     }
   },
-  "lastScanAt": "2026-12-14T23:40:22.008Z"
+  "lastScanAt": "2026-12-21T13:39:40.395Z"
 }
