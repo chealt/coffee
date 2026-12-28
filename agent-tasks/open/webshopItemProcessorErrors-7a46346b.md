@@ -1,14 +1,13 @@
 ---
 id: "webshopItemProcessorErrors-7a46346b"
-status: "done"
+status: "open"
 alarm: "webshopItemProcessorErrors"
 signature: "/aws/lambda/webshopItemProcessor | <time> <uuid> ERROR No price found for <url>"
 logGroup: "/aws/lambda/webshopItemProcessor"
 firstSeen: "2026-10-26"
-lastSeen: "2026-10-26"
-occurrences: 17
----
-# Task webshopItemProcessorErrors-7a46346b
+lastSeen: "2026-12-28"
+occurrences: 19
+---# Task webshopItemProcessorErrors-7a46346b
 
 Detected by the weekly error scan on 2026-10-26. Triggering alarm: `webshopItemProcessorErrors`.
 
